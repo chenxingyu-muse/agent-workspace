@@ -1,0 +1,8 @@
+name: compute-check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          hostname; nproc; free -m | head -2; df -h / | tail -1; uname -a
